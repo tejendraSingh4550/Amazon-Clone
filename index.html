@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone - Dynamic Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <h2 class="logo" id="logo-btn">amazon.in</h2>
+            </div>
+            
+            <div class="nav-search">
+                <!-- Idhar id="search-input" lagaya hai tracking ke liye -->
+                <input type="text" id="search-input" placeholder="Search Amazon.in (e.g., phone, laptop, watch...)" class="search-input">
+                <button class="search-icon">🔍</button>
+            </div>
+
+            <div class="nav-cart">
+                <span class="cart-icon">🛒</span>
+                <span id="cart-count">0</span>
+                <p>Cart</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main>
+        <div class="hero-section">
+            <p>Real-time Search Enabled. Try searching for 'phone', 'laptop', 'shoes', or 'watch'.</p>
+        </div>
+
+        <!-- Product Grid (Yeh ab JavaScript se load hoga) -->
+        <div class="shop-section" id="product-container">
+            <!-- Products will inject here dynamically -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="foot-panel">
+            Back to Top
+        </div>
+        <div class="foot-panel2">
+            <p>© 1996-2026, Amazon.com, Inc. or its affiliates (Dynamic Clone Project)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
